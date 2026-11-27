@@ -1,0 +1,4 @@
+{
+  "displayName": "Markdown Bold Lint",
+  "brief": "Check and fix Markdown bold markers broken by CJK punctuation"
+}

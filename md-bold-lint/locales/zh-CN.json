@@ -1,0 +1,4 @@
+{
+  "displayName": "Markdown 加粗检查",
+  "brief": "检查并修复中文全角标点紧贴加粗星号导致的 Markdown 渲染翻车"
+}

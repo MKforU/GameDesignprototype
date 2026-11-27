@@ -5,3 +5,5 @@
 2. unity动作资源浏览
 3. unity服装资源浏览
 4. 包包人设
+5. gdd-plain — 策划案通读写作（帮助策划快速落实策划案）
+6. md-bold-lint — 中文 Markdown 加粗渲染检查与修复
