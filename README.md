@@ -5,5 +5,8 @@
 2. unity动作资源浏览
 3. unity服装资源浏览
 4. 包包人设
-5. gdd-plain — 策划案通读写作（帮助策划快速落实策划案）
-6. md-bold-lint — 中文 Markdown 加粗渲染检查与修复
+5. 策划案通读写作（原 gdd-plain）— 帮助策划快速落实策划案
+6. Markdown加粗检查（原 md-bold-lint）— 中文 Markdown 加粗渲染检查与修复
+7. unity场景截图工具 — 场景批量截图（16:9 全景 / 9:16 分镜首尾帧）
+8. unity运镜轨道生成 — Cinemachine 样条轨道 + Timeline 运镜镜头批量生成
+9. 场景展示分镜 — 场景展示分镜脚本示例（专业版）
